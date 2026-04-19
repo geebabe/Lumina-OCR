@@ -1,0 +1,9 @@
+.agents/
+.idea/
+.env
+
+frontend/.next/
+frontend/node_modules/
+
+PROJECT_BLUEPRINT.md
+project_idea.md
